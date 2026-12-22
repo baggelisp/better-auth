@@ -1,5 +1,22 @@
 # better-auth
 
+## 1.7.32
+
+### Patch Changes
+
+- [#13555](https://github.com/better-auth/better-auth/pull/13555) [`7da22ad`](https://github.com/better-auth/better-auth/commit/7da22ade25493792f550ff343969f021d97ee5ec) Thanks [@bytaesu](https://github.com/bytaesu)! - The endpoint conflict check now reports only routes the HTTP router serves. It ignores endpoints a later plugin replaces under the same key and server-only endpoints, and lists only the plugins whose methods conflict.
+
+- [#13555](https://github.com/better-auth/better-auth/pull/13555) [`7da22ad`](https://github.com/better-auth/better-auth/commit/7da22ade25493792f550ff343969f021d97ee5ec) Thanks [@bytaesu](https://github.com/bytaesu)! - Better Auth warns when a plugin replaces another plugin's endpoint under the same key with a different route.
+
+- Updated dependencies [[`52fab01`](https://github.com/better-auth/better-auth/commit/52fab016a7663af0c6f312fa9ecabcb91f57e316)]:
+  - @better-auth/core@1.7.32
+  - @better-auth/drizzle-adapter@1.7.32
+  - @better-auth/kysely-adapter@1.7.32
+  - @better-auth/memory-adapter@1.7.32
+  - @better-auth/mongo-adapter@1.7.32
+  - @better-auth/prisma-adapter@1.7.32
+  - @better-auth/telemetry@1.7.32
+
 ## 1.7.31
 
 ### Patch Changes
